@@ -1,6 +1,6 @@
-// AutoGitUpdater day: 2026-11-28
+// AutoGitUpdater day: 2026-11-29
 // Generated arithmetic example 3/3; this is an automated change.
 function transform(value) {
-  return value * 83 + 32;
+  return value * 59 + 93;
 }
-if (transform(2) !== 198) throw new Error('Example check failed');
+if (transform(2) !== 211) throw new Error('Example check failed');
